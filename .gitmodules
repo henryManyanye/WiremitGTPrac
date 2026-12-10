@@ -1,0 +1,6 @@
+[submodule "Wiremit"]
+	path = Wiremit
+	url = https://github.com/henryManyanye/Wiremit.git
+[submodule "WiremitTests"]
+	path = WiremitTests
+	url = https://github.com/henryManyanye/WiremitTests.git
